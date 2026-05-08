@@ -2,7 +2,15 @@
 # Lic en TECNOLOGIAS DE LA INFORMACIÓN
 # 223320827 
 
-# Hello Git & GitHub🐙
+---
+# Mi experiencia Durante esta práctica, el comando que más me marcó fue `git remote`, ya que me permitió entender que un repositorio local puede estar vinculado a diferentes destinos. Al principio, me encontré con el error `remote origin already exists`, lo cual fue un gran aprendizaje para entender que al clonar un proyecto, Git ya reserva ese nombre. Aprender a gestionar ramas con `git branch` y fusionarlas con `git merge` me dio una visión clara de cómo se trabaja en proyectos reales de software para mantener el código organizado y evitar conflictos.
+
+# Desafío encontrado  Al intentar ejecutar el comando `git remote add origin `, la terminal devolvía el error:`fatal: remote origin already exists.`
+
+### Este problema surgió porque previamente utilicé el comando `git clone` para obtener el repositorio base. El comando `clone` configura automáticamente un remoto llamado **origin** que apunta al repositorio fuente, impidiendo añadir uno nuevo con el mismo nombre.
+
+# Solución Para resolverlo, seguí estos pasos: 1. Eliminé el remoto existente con: `git remote remove origin`. 2. Vinculé mi propio repositorio de GitHub con: `git remote add origin [MI_URL]`. 3. Verifiqué el cambio con `git remote -v`.
+
 
 [![Git](https://img.shields.io/badge/Git-2.37+-f14e32?style=for-the-badge&logo=git&logoColor=white&labelColor=101010)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Web-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/)
