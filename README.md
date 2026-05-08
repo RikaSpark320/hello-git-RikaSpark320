@@ -9,7 +9,7 @@
 
 ### Este problema surgió porque previamente utilicé el comando `git clone` para obtener el repositorio base. El comando `clone` configura automáticamente un remoto llamado **origin** que apunta al repositorio fuente, impidiendo añadir uno nuevo con el mismo nombre.
 
-# Solución Para resolverlo, seguí estos pasos: 1. Eliminé el remoto existente con: `git remote remove origin`. 2. Vinculé mi propio repositorio de GitHub con: `git remote add origin [MI_URL]`. 3. Verifiqué el cambio con `git remote -v`.
+# Solución Para resolverlo, seguí estos pasos: 1. Eliminé el remoto existente con: `git remote remove origin`. 2. Vinculé mi propio repositorio de GitHub con: `git remote add origin `. 3. Verifiqué el cambio con `git remote -v`.
 
 
 [![Git](https://img.shields.io/badge/Git-2.37+-f14e32?style=for-the-badge&logo=git&logoColor=white&labelColor=101010)](https://git-scm.com/)
